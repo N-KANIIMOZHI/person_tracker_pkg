@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyc
+*.pyo
+
+# Model weights (large files)
+*.engine
+*.pt
+*.pth
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
