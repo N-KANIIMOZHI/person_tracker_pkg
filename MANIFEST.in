@@ -1,0 +1,7 @@
+# Include weight files
+recursive-include person_tracker/weights *.engine
+recursive-include person_tracker/weights *.pt
+
+# Include documentation
+include README.md
+include requirements.txt
